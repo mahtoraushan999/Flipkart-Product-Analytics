@@ -1,6 +1,6 @@
 # **Flipkart Product Analysis**
 
-📅 Date: [April, 2025]
+📅 Date: [April, 2026]
 
 📁 Project Type: End-to-End Data Analytics Project
 
@@ -144,6 +144,6 @@ Power BI – Dashboard & Visualization
 
 ## ✨ Author
 **Nidhi Devrani**  
-- 📧 nidhidevrani01@gmail.com  
-- 🔗 [LinkedIn](https://www.linkedin.com/in/nidhidevrani/)  
+- 📧 raushanmahto999@gmail.com  
+- 🔗 [LinkedIn](https://www.linkedin.com/in/raushan-kumar-6a1171382/)  
 
